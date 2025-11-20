@@ -2,6 +2,10 @@
   "name": "smart-recipe-generator",
   "version": "0.1.0",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Chandru3003/RecipeFinder.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

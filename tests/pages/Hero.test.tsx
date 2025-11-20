@@ -50,7 +50,7 @@ describe("The Hero Component",()=>{
         render(<Hero/>)
         const about = await screen.findByText('About')
         fireEvent.click(about)
-        expect(global.open).toHaveBeenCalledWith("https://github.com/Sanjukktha/RecipeFinder", "_blank")
+        expect(global.open).toHaveBeenCalledWith("https://github.com/Chandru3003/RecipeFinder", "_blank")
     })
 
     it('will sign the user in with both buttons', async ()=>{
